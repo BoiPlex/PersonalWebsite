@@ -24,8 +24,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
 	metadataBase: new URL("https://karimshami.com"),
-	title: "Karim Shami's Site",
-	description: "Personal website to showcase experience and projects.",
+	title: "Karim Shami's Website",
+	description: "Portfolio website to showcase experience and projects.",
 	openGraph: {
 		url: "/",
 		type: "website",

@@ -1,11 +1,12 @@
-import Image from "next/image";
+import * as motion from "motion/react-client";
+
 import type { Education, Experience, Skill } from "@/lib/types";
 
 import { Badge } from "@/components/ui/badge";
+import BadgeDivider from "@/components/badge-divider";
 import Icon from "@/components/icon";
 import { IconCloud } from "@/components/ui/icon-cloud";
-import BadgeDivider from "@/components/badge-divider";
-import * as motion from "motion/react-client";
+import Image from "next/image";
 import { assetPath } from "@/lib/paths";
 
 export const skills: Skill[] = [
@@ -46,7 +47,7 @@ export const skills: Skill[] = [
 export const education: Education = {
 	name: "University of California, Davis",
 	location: "Davis, CA",
-	date: "Sep 2022 - May 2026",
+	date: "2022 - 2025",
 	degree: "B.S. in Computer Science and Engineering",
 	gpa: 3.5,
 	coursework:
