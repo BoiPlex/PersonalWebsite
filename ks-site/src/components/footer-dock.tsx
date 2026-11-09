@@ -148,7 +148,7 @@ export default function FooterDock() {
 							<TooltipTrigger asChild>
 								<Link
 									href={href}
-									className={footerDockItemClassName}
+									className={footerDockItemClassName + (normalizedPathname == href && " bg-muted dark:bg-muted-foreground/50")}
 									aria-label={label}
 								>
 									{icon}
