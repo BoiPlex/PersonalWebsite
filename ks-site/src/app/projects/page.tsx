@@ -1,11 +1,37 @@
-import BadgeDivider from "@/components/badge-divider";
-import ProjectCard from "@/components/project-card";
-import { Project } from "@/lib/types";
-import { FileTextIcon, PanelsTopLeftIcon, PlayIcon } from "lucide-react";
 import * as motion from "motion/react-client";
+
+import { FileTextIcon, PanelsTopLeftIcon, PlayIcon } from "lucide-react";
+
+import BadgeDivider from "@/components/badge-divider";
+import { Project } from "@/lib/types";
+import ProjectCard from "@/components/project-card";
 
 const projects: Project[] = [
 	// Web Development
+	{
+		name: "Tabular Recipe Maker",
+		description:
+			"Tool that takes a recipe link and turns the recipe into a table based on the parsed ingredient/step hierarchy.",
+		date: "WIP",
+		video: "",
+		image: "/images/recipe-table.png",
+		links: {
+			Website: {
+				href: "https://tabular-recipes.karimshami.com",
+				tooltip: "Deployed site (WIP)",
+			},
+			GitHub: {
+				href: "https://github.com/BoiPlex/RecipeApp",
+			},
+		},
+		skills: [
+			"React",
+			"TypeScript",
+			"Tailwind",
+			"Next.js",
+		],
+		tags: ["frontend"],
+	},
 	{
 		name: "AislePal",
 		description:
@@ -35,6 +61,7 @@ const projects: Project[] = [
 			"Next.js",
 			"PostgreSQL",
 			"Drizzle",
+			"LightFM",
 		],
 		tags: ["frontend", "backend", "ai", "ml"],
 	},
@@ -271,10 +298,10 @@ export default function ProjectsPage() {
 			<div className="self-center grid gap-6 grid-cols-1 md:grid-cols-2 xl:grid-cols-3 mt-4">
 				{(projects as Project[]).map((project, idx) => (
 					<motion.div
-						initial={{ opacity: 0, y: 250, rotate: -10 }}
+						initial={{ opacity: 0, y: 200, rotate: -5 }}
 						whileInView={{ opacity: 1, y: 0, rotate: 0 }}
 						transition={{ duration: 0.6 }}
-						viewport={{ once: true }}
+						viewport={{ once: true, margin: "0px 0px 300px 0px" }}
 						key={project.name}
 					>
 						<ProjectCard project={project} />
